@@ -28,7 +28,7 @@ const FeaturesCarousel = () => {
   ];
 
   return (
-    <section className="relative w-full overflow-hidden flex flex-col items-center justify-center bg-[#0096D6] py-8 md:py-12 border-y-4 border-black">
+    <section className="relative w-full overflow-hidden flex flex-col items-center justify-center bg-[#1a2f3a] py-8 md:py-12 border-y-4 border-black">
       <div className="container px-4 relative h-full flex flex-col items-center">
         
         {/* Card Header */}

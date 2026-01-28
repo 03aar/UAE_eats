@@ -6,7 +6,7 @@ import Footer from "@/components/sections/footer";
 
 export default function ExplorePage() {
   return (
-    <main className="min-h-screen overflow-x-hidden pt-[72px] bg-[#0096D6]">
+    <main className="min-h-screen overflow-x-hidden pt-[72px] bg-[#1a2f3a]">
       <Navigation />
       <div className="py-12 md:py-20">
         <RestaurantDiscovery />

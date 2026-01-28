@@ -11,7 +11,7 @@ import FeaturesCarousel from "@/components/sections/features-carousel";
 
 export default function Home() {
   return (
-    <main className="min-h-screen overflow-x-hidden pt-[20px] md:pt-[40px] bg-[#0096D6]">
+    <main className="min-h-screen overflow-x-hidden pt-[20px] md:pt-[40px] bg-[#1a2f3a]">
       <Navigation />
       <HeroSection />
       <CuratedCategories />
